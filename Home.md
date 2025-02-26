@@ -6,7 +6,7 @@ We create a software that helps increasing/decreasing ridership of shutle buses 
 
 
 ### Use Cases
-* UC1: Cellect Passenger Data 
-[FR1: A Driver Shall Clock In ](https://github.com/danebishop/CS690-BusShuttleProject/issues/3)
+* UC1: Collect Passenger Data 
+* * [FR1: A Driver Shall Clock In ](https://github.com/danebishop/CS690-BusShuttleProject/issues/3)
 
 ### Funcitonal Requirements 
