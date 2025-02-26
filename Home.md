@@ -5,6 +5,6 @@
 We create a software that helps increasing/decreasing ridership of shutle buses at Ball State
 
 
-###Use Cases
+### Use Cases
 
-##Funcitonal Requirements 
+## Funcitonal Requirements 
