@@ -6,5 +6,8 @@ We create a software that helps increasing/decreasing ridership of shutle buses 
 
 
 ### Use Cases
+* UC1: Cellect Passenger Data 
+* * FR1: A driver shall clock in 
 
-## Funcitonal Requirements 
+
+### Funcitonal Requirements 
